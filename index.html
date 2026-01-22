@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divyesh Baviskar | MERN Stack Developer</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-950 text-white overflow-x-hidden">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed w-full bg-gray-900/80 backdrop-blur-md z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-indigo-400">Divyesh</h1>
+      <ul class="hidden md:flex space-x-8 text-sm">
+        <li><a href="#home" class="hover:text-indigo-400">Home</a></li>
+        <li><a href="#about" class="hover:text-indigo-400">About</a></li>
+        <li><a href="#skills" class="hover:text-indigo-400">Skills</a></li>
+        <li><a href="#projects" class="hover:text-indigo-400">Projects</a></li>
+        <li><a href="#contact" class="hover:text-indigo-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex items-center justify-center text-center px-6">
+    <div class="hero-content">
+      <h1 class="hero-title text-4xl md:text-6xl font-bold mb-4">
+        Hi, I'm <span class="text-indigo-400">Divyesh Baviskar</span>
+      </h1>
+      <p class="hero-subtitle text-gray-400 text-lg md:text-xl mb-6">
+        Junior MERN Stack Developer with 2+ Years Experience
+      </p>
+      <a href="#contact"
+        class="hero-btn inline-block bg-indigo-500 hover:bg-indigo-600 px-8 py-3 rounded-full transition">
+        Contact Me
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-gray-900 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">About Me</h2>
+      <p class="text-gray-400 leading-relaxed">
+        I am a passionate <span class="text-indigo-400">Junior MERN Stack Developer</span> with
+        2 years of experience in building scalable, responsive web applications.
+        I have completed <span class="text-indigo-400">5+ real-world projects</span>
+        using modern technologies.
+      </p>
+      <p class="mt-4 text-gray-400">📍 Surat, India</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">HTML</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">CSS</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">Tailwind CSS</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">JavaScript</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">React.js</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">Node.js</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">Express.js</div>
+        <div class="skill-card bg-gray-900 p-6 rounded-lg">MongoDB</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 bg-gray-900 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">
+        Projects (5+ Completed)
+      </h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="project-card bg-gray-950 p-6 rounded-lg">
+          <h3 class="text-xl font-semibold mb-2">MERN E-Commerce</h3>
+          <p class="text-gray-400 text-sm">Authentication, cart, payments.</p>
+        </div>
+        <div class="project-card bg-gray-950 p-6 rounded-lg">
+          <h3 class="text-xl font-semibold mb-2">Admin Dashboard</h3>
+          <p class="text-gray-400 text-sm">Role-based access control.</p>
+        </div>
+        <div class="project-card bg-gray-950 p-6 rounded-lg">
+          <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+          <p class="text-gray-400 text-sm">Responsive animated portfolio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <div class="space-y-4 text-gray-400">
+        <p>📧 divyeshbaviskar443@gmail.com</p>
+        <p>📞 9736463736</p>
+        <p>📍 Surat, India</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-6 text-center text-gray-500 text-sm">
+    © 2026 Divyesh Baviskar. All Rights Reserved.
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Navbar
+    gsap.from("#navbar", {
+      y: -80,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out"
+    });
+
+    // Hero
+    gsap.from(".hero-title", {
+      opacity: 0,
+      y: 60,
+      duration: 1,
+      delay: 0.4
+    });
+
+    gsap.from(".hero-subtitle", {
+      opacity: 0,
+      y: 40,
+      duration: 1,
+      delay: 0.7
+    });
+
+    gsap.from(".hero-btn", {
+      opacity: 0,
+      scale: 0.8,
+      duration: 0.8,
+      delay: 1,
+      ease: "back.out(1.7)"
+    });
+
+    // Sections
+    gsap.utils.toArray("section").forEach(section => {
+      gsap.from(section, {
+        opacity: 0,
+        y: 80,
+        duration: 1,
+        scrollTrigger: {
+          trigger: section,
+          start: "top 80%",
+        }
+      });
+    });
+
+    // Cards animation
+    gsap.from(".skill-card, .project-card", {
+      opacity: 0,
+      y: 40,
+      stagger: 0.15,
+      duration: 1,
+      scrollTrigger: {
+        trigger: ".skill-card",
+        start: "top 85%"
+      }
+    });
+
+    // Hover effect
+    document.querySelectorAll("a").forEach(btn => {
+      btn.addEventListener("mouseenter", () => {
+        gsap.to(btn, { scale: 1.05, duration: 0.3 });
+      });
+      btn.addEventListener("mouseleave", () => {
+        gsap.to(btn, { scale: 1, duration: 0.3 });
+      });
+    });
+  </script>
+
+</body>
+</html>
